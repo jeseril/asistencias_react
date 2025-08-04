@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "cliente": "Juan Pérez",
+    "tipo": "vial",
+    "fecha": "2024-08-01T10:30:00",
+    "estado": "finalizado",
+    "ubicacion": "Calle 123, Bogotá"
+  },
+  {
+    "id": 2,
+    "cliente": "María Gómez",
+    "tipo": "eléctrico",
+    "fecha": "2024-08-02T14:00:00",
+    "estado": "en_proceso",
+    "ubicacion": "Carrera 45, Medellín"
+  },
+  {
+    "id": 3,
+    "cliente": "Luis Torres",
+    "tipo": "vial",
+    "fecha": "2024-08-03T08:15:00",
+    "estado": "solicitado",
+    "ubicacion": "Av. Siempre Viva, Cali"
+  }
+]
